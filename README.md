@@ -10,9 +10,9 @@ projects easier to read, audit, and ship.
 - **[TovekPro](https://github.com/orazal12/TovekPro)** — a readability-focused
   fork of the Tovek Luau decompiler. OOP method recovery, semantic naming for
   Roblox APIs, cleaner control flow, and a one-flag `--pro` preset.
-- **[Luau Guard](https://github.com/orazal12/luau-guard)** — a static analyzer
-  for Roblox remote-event security. Follows client-controlled values into
-  dangerous sinks such as `require`, `loadstring`, and `Instance.new`.
+- **[Postern](https://github.com/orazal12/postern)** — a Roblox Studio plugin
+  that scans places for backdoors and traces client-controlled remote arguments
+  into dangerous sinks such as `require`, `loadstring`, and `Instance.new`.
 - **[orazal12.github.io](https://orazal12.github.io)** — project index and
   notes on Luau tooling.
 
